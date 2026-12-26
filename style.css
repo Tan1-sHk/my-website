@@ -1,0 +1,123 @@
+body{
+    font-family: Verdana, sans-serif;
+    font-size: 2em;
+    color:white;
+    background-color: black;
+  background-image:
+    radial-gradient(white 1px, transparent 2px),
+    radial-gradient(#dbeafe 1.5px, transparent 3px),
+    radial-gradient(rgba(255, 255, 255, 0.7) 1px, transparent 2px);
+  background-size: 320px 320px, 210px 210px, 140px 140px;
+  background-position: 0 0, 60px 90px, 110px 40px;
+}
+
+.christmas-footer {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 45px 30px 35px 30px;
+    text-align: center;
+    background: radial-gradient(circle at top, #9e1b1b 0%, #590909 100%);
+    color: #fff6e5;
+    font-family: 'Trebuchet MS', sans-serif;
+    border-top: 6px solid #ffd700;
+    border-bottom: 6px solid #ffd700;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(89, 9, 9, 0.35);
+  }
+
+  .christmas-footer h2 {
+    margin: 0 0 15px 0;
+    color: #ffd700;
+    font-family: 'Georgia', serif;
+    font-size: 28px;
+    font-style: italic;
+  }
+
+  .christmas-footer p {
+    margin: 0 auto 30px auto;
+    max-width: 580px;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  /* Animated Lighted Candle */
+  .candle-container {
+    position: relative;
+    width: 40px;
+    height: 90px;
+    margin: 20px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  .flame {
+    width: 14px;
+    height: 26px;
+    background: radial-gradient(circle at 50% 80%, #ffffff 10%, #ffeb3b 45%, #ff9800 80%, transparent 100%);
+    border-radius: 50% 50% 35% 35%;
+    box-shadow: 0 0 15px #ffeb3b, 0 0 30px #ff9800, 0 0 45px #ff5722;
+    animation: flicker 1.5s infinite alternate ease-in-out;
+    transform-origin: bottom center;
+  }
+
+  .wick {
+    width: 2px;
+    height: 6px;
+    background: #2c1a0e;
+  }
+
+  .candle-body {
+    width: 26px;
+    height: 48px;
+    background: linear-gradient(to right, #f5e6d3, #fffdf9, #d9c3a9);
+    border-radius: 4px 4px 2px 2px;
+    box-shadow: inset 0 -4px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .candle-holder {
+    width: 44px;
+    height: 8px;
+    background: linear-gradient(to right, #b8860b, #ffd700, #b8860b);
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  }
+
+  @keyframes flicker {
+    0% {
+      transform: scale(1) rotate(-1deg);
+      opacity: 0.95;
+    }
+    50% {
+      transform: scale(1.06, 0.95) rotate(1.5deg);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(0.96, 1.05) rotate(-1.5deg);
+      opacity: 0.9;
+    }
+  }
+/* Festive Gold Buttons */
+a {
+  display: inline-block;
+  margin: 15px 0;
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #ffd700 0%, #f8b229 50%, #d4af37 100%);
+  color: #4a0404; /* Deep crimson text for strong contrast */
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none; /* Removes the default underline */
+  border-radius: 30px; /* Makes the pill/rounded shape */
+  border: 2px solid #fff6e5;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover Effect when the mouse moves over the button */
+a:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 25px rgba(255, 215, 0, 0.75);
+  background: linear-gradient(135deg, #fff099 0%, #ffd700 100%);
+}
